@@ -1,0 +1,17 @@
+id = "devourerofuretra/nixpkgs-search"
+name = "Nixpkgs Search"
+version = "0.2.0"
+plugin_api = 63
+author = "DevourerOfUretra"
+license = "MIT"
+icon = "package"
+description = "Search nixpkgs packages from the Noctalia launcher."
+tags = ["launcher", "utility", "development", "nixos"]
+dependencies = ["awk", "bash", "cat", "flock", "head", "jq", "mkdir", "mv", "nix", "readlink", "sort"]
+
+[[launcher_provider]]
+id = "search"
+entry = "launcher.luau"
+prefix = "nixpkgs"
+glyph = "package"
+debounce_ms = 200

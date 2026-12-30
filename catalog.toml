@@ -1,11 +1,11 @@
 [[plugin]]
-id          = "devourerofuretra/nix-search"
-name        = "Nix Search"
-version     = "0.1.0"
-author      = "DevourerOfUretra"
-license     = "MIT"
-icon        = "package"
-description = "Search nixpkgs packages from the Noctalia launcher."
-plugin_api  = 24
-tags        = ["nix", "search", "launcher"]
-dependencies = ["nix", "jq"]
+id           = "devourerofuretra/nixpkgs-search"
+name         = "Nixpkgs Search"
+version      = "0.2.0"
+author       = "DevourerOfUretra"
+license      = "MIT"
+icon         = "package"
+description  = "Search nixpkgs packages from the Noctalia launcher."
+plugin_api   = 63
+tags         = ["launcher", "utility", "development", "nixos"]
+dependencies = ["awk", "bash", "cat", "flock", "head", "jq", "mkdir", "mv", "nix", "readlink", "sort"]

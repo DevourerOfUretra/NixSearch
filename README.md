@@ -1,14 +1,14 @@
-# Nix Search
+# Nixpkgs Search
 
 A Noctalia v5.8.0 plugin that searches nixpkgs packages from the launcher.
 
-![Nix Search in the launcher](screenshots/search.png)
+![Nixpkgs Search in the launcher](screenshots/search.png)
 
 ## Requirements
 
-- Noctalia v5.8.0 (plugin API 24+)
+- Noctalia v5.8.0 (plugin API 63)
 - Nix with flakes enabled and `nixpkgs` available to `nix search nixpkgs`
-- `jq`, `bash`, and `flock` (util-linux)
+- `awk`, `bash`, `cat`, `flock` (util-linux), `head`, `jq`, `mkdir`, `mv`, `readlink`, and `sort` on `PATH`
 - `git` (Noctalia uses it to fetch git sources)
 
 On NixOS, install `jq` with `nix profile install nixpkgs#jq` or add `pkgs.jq` to `environment.systemPackages`.
@@ -16,17 +16,17 @@ On NixOS, install `jq` with `nix profile install nixpkgs#jq` or add `pkgs.jq` to
 ## Installation
 
 ```fish
-noctalia msg plugins source add devourer-nix-search git https://github.com/DevourerOfUretra/NixSearch
-noctalia msg plugins enable devourerofuretra/nix-search
+noctalia msg plugins source add devourer-nixpkgs-search git https://github.com/DevourerOfUretra/NixSearch
+noctalia msg plugins enable devourerofuretra/nixpkgs-search
 ```
 
-You can also add the repository URL as a git source in **Settings → Plugins**, then enable **Nix Search**.
+You can also add the repository URL as a git source in **Settings → Plugins**, then enable **Nixpkgs Search**.
 
 ## Usage
 
-Type `/nix vim` in the launcher. The first query starts building the package index in the background (it needs network access and may take a few minutes) — if "Building index…" appears, repeat the query a bit later. Press Enter on a result to copy the package name to the clipboard.
+Type `/nixpkgs vim` in the launcher. The first query starts building the package index in the background (it needs network access and may take a few minutes) — if "Building index, try your query again a bit later" appears, repeat the query later. Press Enter on a result to copy the package name to the clipboard.
 
-The index and build log are stored in `noctalia.pluginDataDir()`.
+The index, system marker, lock file, and build log are stored in `noctalia.pluginDataDir()`.
 
 ## License
 
