@@ -1,0 +1,12 @@
+id = "devourerofuretra/nix-search"
+name = "Nix Search"
+version = "0.1.0"
+plugin_api = 24
+author = "DevourerOfUretra"
+
+[[launcher_provider]]
+id = "search"
+entry = "launcher.luau"
+prefix = "nix"
+glyph = "package"
+debounce_ms = 200
