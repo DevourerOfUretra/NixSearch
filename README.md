@@ -2,6 +2,8 @@
 
 A Noctalia v5.8.0 plugin that searches nixpkgs packages from the launcher.
 
+![Nix Search in the launcher](screenshots/search.png)
+
 ## Requirements
 
 - `nix`
