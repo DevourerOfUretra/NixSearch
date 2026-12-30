@@ -27,3 +27,7 @@ You can also add the repository URL as a git source in **Settings → Plugins**,
 Type `/nix vim` in the launcher. The first query starts building the package index in the background (it needs network access and may take a few minutes) — if "Building index…" appears, repeat the query a bit later. Press Enter on a result to copy the package name to the clipboard.
 
 The index and build log are stored in `noctalia.pluginDataDir()`.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
