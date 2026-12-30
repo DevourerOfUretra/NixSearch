@@ -3,6 +3,11 @@ name = "Nix Search"
 version = "0.1.0"
 plugin_api = 24
 author = "DevourerOfUretra"
+license = "MIT"
+icon = "package"
+description = "Search nixpkgs packages from the Noctalia launcher."
+tags = ["nix", "search", "launcher"]
+dependencies = ["nix", "jq"]
 
 [[launcher_provider]]
 id = "search"

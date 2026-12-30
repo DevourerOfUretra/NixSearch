@@ -8,4 +8,4 @@ icon        = "package"
 description = "Search nixpkgs packages from the Noctalia launcher."
 plugin_api  = 24
 tags        = ["nix", "search", "launcher"]
-dependencies = ["jq"]
+dependencies = ["nix", "jq"]
